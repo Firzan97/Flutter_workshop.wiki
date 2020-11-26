@@ -1,7 +1,8 @@
 # 1.Container;
 ## Replace Main.dart
 
-`import 'package:flutter/material.dart';
+`
+import 'package:flutter/material.dart';
 import 'package:flutter_app/pokemonHome.dart';
 
 void main() {
